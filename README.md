@@ -51,7 +51,7 @@ The three-page PDF uses Georgia with burgundy headings and links, comfortable sp
 
 ## GitHub Pages
 
-Intended repository: `durgesh-qcat/durgesh-qcat.github.io`.
+Intended repository: `durgeshcats661-collab/durgeshcats661-collab.github.io`.
 
 ```sh
 npm run build:pages
@@ -59,7 +59,7 @@ npm run build:pages
 
 This statically exports the website to `out/`, including all PDFs and `.nojekyll`. Select **Settings → Pages → Source → GitHub Actions** in the repository. The included workflow builds and deploys pushes to `main` or a manual workflow run.
 
-Public address: https://durgesh-qcat.github.io/. The GitHub Actions workflow publishes updates pushed to `main`. This setup targets a root user website; a repository subpath or custom domain requires updating the base path and `profile.siteUrl`.
+Public address: https://durgeshcats661-collab.github.io/. The GitHub Actions workflow publishes updates pushed to `main`. This setup targets a root user website; a repository subpath or custom domain requires updating the base path and `profile.siteUrl`.
 
 ## Validation
 
